@@ -10,10 +10,9 @@ class Solution {
         if(sum<nums[0]) return nums[0]+1;
         Set<Integer> set=new HashSet<>();
         for(int val:nums) set.add(val);
-        int res=sum;
-        while(set.contains(res)){
-            res++;
+        while(set.contains(sum)){
+            sum++;
         }
-        return res;
+        return sum;
     }
 }
